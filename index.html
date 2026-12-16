@@ -129,10 +129,12 @@ h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-st
 .reply-section { padding-top:83px; padding-bottom:90px; background:#842a25; }
 .reply-box { width:min(520px,100%); margin:0 auto; padding:27px; border:1px solid #e8c68a40; background:#ffffff08; }
 .reply-box h3 { margin:0 0 8px; color:#ffe9c9; font-size:21px; font-weight:400; letter-spacing:.15em; text-align:center; }
-.reply-box > p { margin:0 0 22px; color:#ebcdb4a8; font-size:12px; text-align:center; }
+.reply-box > p { margin:0 0 22px; color:#ebcdb4a8; font-size:12px; line-height:1.8; text-align:center; }
 .reply-form { display:grid; gap:13px; }
 .reply-form label { display:grid; grid-template-columns:75px 1fr; align-items:center; gap:10px; color:#f0d4ae; font-size:12px; }
 .reply-form select,.reply-form input { width:100%; min-height:40px; padding:0 11px; border:1px solid #f0d7aa50; border-radius:3px; outline:0; color:#fff1d9; background:#71231f; }
+.reply-form input::placeholder { color:#e4c4a585; }
+.reply-form .honeypot { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
 .reply-form select:focus,.reply-form input:focus { border-color:var(--gold); }
 .reply-form option { color:#fff; background:#71231f; }
 .reply-form .action { width:100%; margin-top:4px; }
@@ -258,12 +260,15 @@ h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-st
       <h2 class="section-title">期待与您　共赴良辰</h2>
       <p class="section-subtitle">KINDLY REPLY　·　祝福由心，来去随意</p>
       <div class="reply-box reveal">
-        <h3>留一份回音给新人</h3>
-        <p>选择出席情况，生成一段回复。内容只会复制到剪贴板，不会自动发送。</p>
+        <h3>请留一份回音给新人</h3>
+        <p>提交后回执会保存在新人的私有仓库，仅授权成员可查看；仅用于婚礼安排。请勿填写身份证号等敏感信息。</p>
         <form class="reply-form" id="replyForm">
-          <label for="attendance"><span>出席情况</span><select id="attendance"><option value="出席">很期待，届时出席</option><option value="待定">行程待定，稍后确认</option><option value="无法出席">遗憾无法到场</option></select></label>
-          <label for="guestName"><span>您的称呼</span><input id="guestName" maxlength="30" placeholder="请填写姓名（选填）"></label>
-          <button class="action primary" type="submit">复制回复内容　♡</button>
+          <label for="guestName"><span>您的称呼</span><input id="guestName" name="name" maxlength="40" autocomplete="name" required placeholder="请填写姓名"></label>
+          <label for="attendance"><span>出席情况</span><select id="attendance" name="attendance" required><option value="attending">很期待，届时出席</option><option value="tentative">行程待定，稍后确认</option><option value="decline">遗憾无法到场</option></select></label>
+          <label for="guestCount"><span>出席人数</span><input id="guestCount" name="guests" type="number" min="1" max="10" value="1" required></label>
+          <label for="guestNote"><span>留言（选填）</span><input id="guestNote" name="note" maxlength="300" placeholder="想对新人说的话"></label>
+          <label class="honeypot" aria-hidden="true" for="guestWebsite">网站<input id="guestWebsite" name="website" tabindex="-1" autocomplete="off"></label>
+          <button class="action primary" id="submitRsvp" type="submit">提交出席回执　♡</button>
         </form>
         <p class="reply-help" id="replyHelp" role="status" aria-live="polite"></p>
       </div>
@@ -275,6 +280,7 @@ h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-st
 
 <script>
 (() => {
+  const RSVP_ENDPOINT = "https://jiang-wedding-rsvp.zhuyiq842.workers.dev/api/rsvp";
   const toast = document.querySelector("#toast");
   let toastTimer;
   function showToast(message) {
@@ -388,16 +394,41 @@ h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-st
 
   document.querySelector("#replyForm").addEventListener("submit", async event => {
     event.preventDefault();
-    const attendance = document.querySelector("#attendance").value;
-    const name = document.querySelector("#guestName").value.trim();
-    const greeting = name ? `${name}回复：` : "";
-    const message = `${greeting}${attendance}。恭喜洪江流与江宜静新婚，祝二位幸福美满！`;
     const help = document.querySelector("#replyHelp");
+    const form = event.currentTarget;
+    const button = document.querySelector("#submitRsvp");
+    if (RSVP_ENDPOINT.includes("YOUR-WORKER")) {
+      help.textContent = "在线回执尚未配置，请直接联系新人回复。";
+      return;
+    }
+    if (!form.reportValidity()) return;
+    const payload = {
+      name: document.querySelector("#guestName").value.trim(),
+      attendance: document.querySelector("#attendance").value,
+      guests: Number(document.querySelector("#guestCount").value),
+      note: document.querySelector("#guestNote").value.trim(),
+      website: document.querySelector("#guestWebsite").value
+    };
+    button.disabled = true;
+    button.textContent = "正在提交…";
+    help.textContent = "";
     try {
-      const copied = await copyText(message);
-      help.textContent = copied ? `已复制：「${message}」请粘贴发送给新人。` : `请手动复制：「${message}」`;
+      const response = await fetch(RSVP_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || `提交失败（${response.status}）`);
+      help.textContent = "已收到回执，谢谢你！";
+      form.reset();
     } catch (error) {
-      help.textContent = `请手动复制：「${message}」`;
+      help.textContent = error instanceof TypeError
+        ? "连接回执服务失败，请稍后重试或直接联系新人。"
+        : error.message;
+    } finally {
+      button.disabled = false;
+      button.textContent = "提交出席回执　♡";
     }
   });
 })();
