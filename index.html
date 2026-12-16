@@ -415,7 +415,7 @@ h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-st
     try {
       const response = await fetch(RSVP_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "text/plain" },
         body: JSON.stringify(payload)
       });
       const result = await response.json().catch(() => ({}));
