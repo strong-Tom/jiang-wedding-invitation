@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#261c21">
+<meta name="description" content="洪江流与江宜静，谨订于2027年1月2日，在江西吉安青原山共赴婚礼。">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="洪江流 & 江宜静｜婚礼邀请">
+<meta property="og:description" content="此后山高水长，皆有人同行。2027年1月2日，期待与您共赴良辰。">
+<title>洪江流 & 江宜静 · 婚礼邀请</title>
+<style>
+:root {
+  color-scheme: light;
+  --red: #713e3c;
+  --red-deep: #39232b;
+  --red-light: #a56d5e;
+  --gold: #dfc28a;
+  --gold-soft: #9f7a4d;
+  --cream: #f5ede0;
+  --ink: #30272a;
+  --muted: #76635d;
+  --line: rgba(135,99,67,.25);
+  --night: #261c21;
+  --paper: #f2eadc;
+  --serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 74px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--cream);
+  background: var(--red);
+  font-family: var(--serif);
+  overflow-x: hidden;
+}
+button { font: inherit; }
+button, a, summary { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.page-grain {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+  opacity: .14;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+}
+.topbar {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(18px,5vw,72px);
+  border-bottom: 1px solid transparent;
+  transition: background .3s,border-color .3s;
+}
+.topbar.scrolled { border-color:#ffffff20; background:#7f2722db; backdrop-filter:blur(14px); }
+.brand { display:flex; align-items:center; gap:9px; color:var(--gold); font:10px/1.2 Georgia,serif; letter-spacing:.25em; }
+.brand-stamp { width:27px; height:27px; display:grid; place-items:center; border:1px solid #e8c68a8a; border-radius:4px; font-family:var(--serif); font-size:15px; }
+.nav { display:flex; align-items:center; gap:clamp(15px,3vw,34px); color:#f9e8c7c7; font-size:11px; letter-spacing:.08em; }
+.nav a { transition:color .2s; }.nav a:hover { color:#fff5da; }
+.share-top { padding:8px 13px; border:1px solid #edcd93a6; border-radius:99px; color:var(--cream); background:#ffffff0b; font-size:11px; transition:background .2s; }
+.share-top:hover { background:#ffffff1a; }
+.hero { position:relative; min-height:980px; display:flex; flex-direction:column; align-items:center; overflow:hidden; padding:118px 24px 0; text-align:center; isolation:isolate; }
+.hero::before { position:absolute; z-index:-2; inset:0; content:""; background:radial-gradient(ellipse at 50% 45%,#c64c3825 0,transparent 55%),linear-gradient(180deg,#9f342c,#a7352d 56%,#b04232); }
+.hero::after { position:absolute; z-index:-1; right:-15%; bottom:0; left:-15%; height:43%; content:""; background:linear-gradient(180deg,transparent,#9a302b55 65%); }
+.hero-kicker { color:var(--gold); font:11px Georgia,serif; letter-spacing:.47em; text-transform:uppercase; }
+.seal { width:69px; height:69px; display:grid; place-items:center; margin:34px 0 22px; border:1px solid #f4d69f; border-radius:8px; color:#8d332b; background:linear-gradient(145deg,#f6dfad,#d8b274); box-shadow:0 10px 24px #4e171940,inset 0 0 0 4px #f4dcae; transform:rotate(-5deg); }
+.seal span { width:52px; height:52px; display:grid; place-items:center; border:1px solid #a87b47a3; border-radius:5px; font-size:28px; transform:rotate(5deg); }
+h1 { margin:0; color:#fff2d6; font-size:clamp(39px,7vw,74px); font-weight:400; line-height:1.35; letter-spacing:.13em; text-shadow:0 4px 24px #6d211f35; }
+h1 .amp { color:var(--gold); font-family:Georgia,serif; font-size:.55em; font-style:italic; letter-spacing:0; vertical-align:middle; }
+.date-line { margin:18px 0 5px; color:var(--gold); font:clamp(23px,4vw,36px) Georgia,serif; letter-spacing:.24em; }
+.date-meta { color:#f3dec0c9; font-size:14px; letter-spacing:.22em; }
+.date-lunar { margin-top:10px; color:#e7c7a6a6; font-size:12px; letter-spacing:.15em; }
+.ornament { width:220px; display:flex; align-items:center; justify-content:center; gap:11px; margin:28px 0 24px; color:var(--gold); }
+.ornament::before,.ornament::after { height:1px; flex:1; content:""; background:linear-gradient(90deg,transparent,#e8c68a7a); }
+.ornament::after { transform:rotate(180deg); }
+.ornament span { font-size:9px; }
+.invite-copy { color:#fff0d6; font-size:clamp(17px,2.4vw,22px); letter-spacing:.18em; line-height:1.95; }
+.invite-copy strong { margin:0 .4em; color:#f4d49b; font-weight:400; }
+.hero-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:22px; }
+.action { min-height:41px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:0 17px; border:1px solid #f3d9aa82; border-radius:99px; color:#fff0d6; background:#ffffff0c; font-size:11px; letter-spacing:.05em; transition:background .2s,transform .2s; }
+.action:hover { transform:translateY(-2px); background:#ffffff20; }
+.action.primary { color:#6f251e; background:linear-gradient(120deg,#f4d9a1,#d7b16e); border-color:#f8e2b9; }
+.action.primary:hover { background:#ffe5af; }
+.sun { position:absolute; z-index:-1; right:clamp(50px,18vw,265px); bottom:22%; width:clamp(65px,9vw,100px); aspect-ratio:1; border-radius:50%; background:#f6d794; box-shadow:0 0 25px 10px #f7d58b7a,0 0 100px 40px #edae6a30; animation:sunrise 6s ease-in-out infinite alternate; }
+.bird { position:absolute; z-index:1; color:#f0bb83a8; font-size:22px; letter-spacing:4px; }
+.bird.b1 { left:14%; bottom:31%; transform:scale(.8); }.bird.b2 { left:19%; bottom:32%; transform:scale(.6); }
+.landscape { position:absolute; z-index:-1; right:0; bottom:0; left:0; width:100%; height:45%; }
+.mountain-layer { transform-origin:center bottom; will-change:transform; }
+.scroll-cue { position:absolute; right:0; bottom:24px; left:0; color:#f1d8ae9c; font:9px Georgia,serif; letter-spacing:.28em; }
+.scroll-cue span { display:block; margin-top:9px; font-size:16px; animation:bob 1.8s ease-in-out infinite; }
+.section { position:relative; padding:95px 24px; }
+.inner { width:min(900px,100%); margin:0 auto; }
+.section-title { margin:0; color:#ffe9c3; font-size:clamp(26px,4vw,38px); font-weight:400; letter-spacing:.22em; text-align:center; }
+.section-subtitle { margin:12px 0 35px; color:#e6c6a9b5; font:10px Georgia,serif; letter-spacing:.3em; text-align:center; }
+.details-section { background:linear-gradient(180deg,#a5362e,#9b3029 58%,#912e28); }
+.info-card { padding:clamp(24px,5vw,52px); border:1px solid var(--line); background:linear-gradient(135deg,#ffffff06,#6e1d1b12); box-shadow:0 25px 65px #5e1b1820; }
+.info-row { display:grid; grid-template-columns:104px 1fr; gap:20px; padding:23px 0; border-bottom:1px solid #f1d7ad38; }
+.info-row:last-of-type { border:0; }
+.info-label { padding-top:5px; color:var(--gold-soft); font-size:12px; letter-spacing:.2em; }
+.info-main { color:#fff0d5; font-size:20px; letter-spacing:.08em; }
+.info-sub { margin-top:8px; color:#e7c5aab8; font-size:13px; line-height:1.9; letter-spacing:.06em; }
+.times { display:grid; grid-template-columns:repeat(3,1fr); margin:17px 0 9px; border-top:1px solid #f1d7ad3d; border-bottom:1px solid #f1d7ad3d; }
+.time { padding:21px 8px; text-align:center; }.time + .time { border-left:1px solid #f1d7ad3d; }
+.time strong { display:block; color:var(--gold); font:22px Georgia,serif; letter-spacing:.09em; }
+.time span { display:block; margin-top:8px; color:#e8cdb5c4; font-size:12px; letter-spacing:.16em; }
+.note { margin:19px 0 0; color:#f0d7b8b8; font-size:13px; letter-spacing:.1em; text-align:center; }
+.map-link { display:inline-flex; align-items:center; gap:7px; margin-top:13px; color:#f3d39b; font-size:12px; text-decoration:underline; text-underline-offset:4px; }
+.countdown-section { padding-top:80px; padding-bottom:84px; background:#792722; }
+.countdown-wrap { display:flex; align-items:center; justify-content:center; gap:clamp(12px,4vw,42px); }
+.count { min-width:73px; text-align:center; }.count b { display:block; color:#f3d8a4; font:clamp(27px,5vw,43px) Georgia,serif; font-weight:400; letter-spacing:.04em; font-variant-numeric:tabular-nums; }
+.count span { display:block; margin-top:9px; color:#efd3b2a6; font-size:10px; letter-spacing:.24em; }
+.count-sep { margin-top:-15px; color:#d5a96f; font:24px Georgia,serif; }
+.count-caption { margin:27px 0 0; color:#ead3baad; font-size:12px; letter-spacing:.17em; text-align:center; }
+.promise-section { min-height:570px; display:flex; align-items:center; justify-content:center; overflow:hidden; background:linear-gradient(180deg,#8b2c26,#9a3029 55%,#a0332b); text-align:center; }
+.promise-section::before { position:absolute; top:50%; left:50%; width:min(660px,85vw); aspect-ratio:1; content:""; border:1px solid #ebc88d20; border-radius:50%; box-shadow:0 0 0 35px #ebc88d08,0 0 0 72px #ebc88d05; transform:translate(-50%,-50%); }
+.promise { position:relative; max-width:700px; }.promise .small { color:var(--gold); font:11px Georgia,serif; letter-spacing:.4em; }
+.promise h2 { margin:25px 0 13px; color:#fff0d7; font-size:clamp(29px,5vw,48px); font-weight:400; letter-spacing:.18em; line-height:1.75; }
+.promise p { color:#edcfadbd; font-size:12px; letter-spacing:.25em; }
+.promise .ornament { margin:25px auto; }
+.footer { padding:34px 20px 40px; color:#e7c8a9a6; background:#73241f; font-size:11px; letter-spacing:.17em; text-align:center; }
+.footer .seal-mini { width:28px; height:28px; display:grid; place-items:center; margin:0 auto 13px; border:1px solid #e8c68a88; border-radius:4px; color:var(--gold); }
+.toast { position:fixed; z-index:30; right:20px; bottom:20px; left:20px; width:max-content; max-width:calc(100% - 40px); margin:auto; padding:12px 18px; border:1px solid #f1d39d77; border-radius:4px; color:#fff1dc; background:#6b211ff2; box-shadow:0 8px 30px #4c17175c; font-size:12px; line-height:1.6; text-align:center; opacity:0; pointer-events:none; transform:translateY(12px); transition:opacity .25s,transform .25s; }
+.toast.show { opacity:1; transform:translateY(0); }
+.reveal { opacity:0; transform:translateY(20px); transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1); }
+.reveal.visible { opacity:1; transform:none; }
+@keyframes sunrise { from { transform:translateY(0); } to { transform:translateY(-11px); } }
+@keyframes bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(5px); } }
+@media (max-width:760px) {
+  .topbar { height:58px; padding:0 15px; }.brand { font-size:9px; letter-spacing:.15em; }.brand-stamp { width:24px;height:24px; }
+  .nav { gap:12px; }.nav a { display:none; }.share-top { padding:7px 10px; font-size:10px; }
+  .hero { min-height:920px; padding:99px 18px 0; }.hero-kicker { font-size:9px; letter-spacing:.34em; }
+  .seal { width:59px;height:59px;margin:29px 0 17px; }.seal span { width:45px;height:45px; font-size:24px; }
+  h1 { font-size:clamp(34px,8.5vw,54px); letter-spacing:.09em; }.date-line { margin-top:14px; font-size:28px; }.date-meta { font-size:12px; }
+  .invite-copy { font-size:17px; }.hero-actions { margin-top:17px; }.landscape { height:34%; }.sun { bottom:19%; }
+  .section { padding:72px 18px; }.info-row { grid-template-columns:60px 1fr; gap:11px; padding:19px 0; }
+  .info-main { font-size:17px; }.info-sub { font-size:12px; }.time { padding:17px 4px; }.time strong { font-size:18px; }.time span { font-size:10px; }
+  .countdown-section { padding:67px 15px; }.countdown-wrap { gap:10px; }.count { min-width:55px; }.count b { font-size:30px; }.count span { font-size:9px; }
+  .promise-section { min-height:470px; }
+}
+@media (max-width:380px) {
+  .hero { min-height:880px; }.nav { gap:7px; }.share-top { padding:7px 8px; }
+  h1 { font-size:32px; }.invite-copy { font-size:15px; }
+  .countdown-wrap { gap:6px; }.count { min-width:48px; }.count b { font-size:26px; }.count-sep { font-size:18px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
+
+body {
+  color: var(--cream);
+  background: var(--night);
+  font-family: var(--serif);
+}
+.page-grain { z-index: 20; opacity: .09; mix-blend-mode: soft-light; }
+.atmosphere {
+  position: fixed;
+  z-index: 6;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.topbar {
+  height: 72px;
+  padding-inline: clamp(20px, 6vw, 92px);
+  border-color: #dfc28a16;
+  background: linear-gradient(180deg, #20191dde, #20191d00);
+  transition: background .45s, border-color .45s, height .45s;
+}
+.topbar.scrolled {
+  height: 62px;
+  border-color: #dfc28a30;
+  background: #261c21eF;
+  backdrop-filter: blur(18px);
+}
+.brand { color: #e8d4ae; letter-spacing: .24em; }
+.brand-stamp {
+  width: 30px;
+  height: 30px;
+  border-color: #dfc28a9c;
+  color: var(--gold);
+  transform: rotate(-7deg);
+}
+.nav { gap: clamp(17px, 3vw, 38px); color: #eee2d0c9; }
+.nav a { position: relative; padding: 10px 0; }
+.nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 3px;
+  left: 0;
+  height: 1px;
+  content: "";
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .35s;
+}
+.nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+.share-top {
+  padding: 9px 16px;
+  border-color: #dfc28a78;
+  color: #f2e7d3;
+  background: #ffffff08;
+  letter-spacing: .12em;
+  transition: background .3s, color .3s, transform .3s;
+}
+.share-top:hover { color: var(--night); background: var(--gold); transform: translateY(-1px); }
+.hero {
+  min-height: max(760px, 100svh);
+  padding: clamp(116px, 15vh, 164px) 24px 110px;
+  background: #281d23;
+  box-shadow: inset 0 0 0 1px #e4c78d24;
+}
+.hero::before {
+  inset: -10%;
+  background:
+    radial-gradient(ellipse at 50% 46%, #c7916547 0, #9d695424 21%, transparent 52%),
+    radial-gradient(ellipse at 14% 64%, #92605d22, transparent 44%),
+    radial-gradient(ellipse at 86% 32%, #c5a16b20, transparent 40%),
+    linear-gradient(155deg, #261c21 5%, #39232b 52%, #2c2025 100%);
+  animation: glow-drift 20s ease-in-out infinite alternate;
+}
+.hero::after {
+  right: 5vw;
+  bottom: 24px;
+  left: 5vw;
+  height: auto;
+  border-top: 1px solid #dfc28a35;
+  background: linear-gradient(180deg, transparent, #21181b40);
+  pointer-events: none;
+}
+.hero-kicker { color: #dfc28a; font-size: 10px; letter-spacing: .55em; }
+.seal {
+  width: 76px;
+  height: 76px;
+  margin: clamp(26px, 5vh, 44px) 0 24px;
+  border: 1px solid #f1d8a3;
+  border-radius: 50%;
+  color: #41262c;
+  background: radial-gradient(circle at 30% 23%, #f8e9c2, #c8a970 76%);
+  box-shadow: 0 0 0 6px #dfc28a0b, 0 0 35px #d8b57b2b, inset 0 0 0 3px #f4e3bf;
+  animation: seal-arrive 1.3s .15s both cubic-bezier(.2,.8,.2,1);
+}
+.seal span {
+  width: 57px;
+  height: 57px;
+  border: 1px solid #8e6d4380;
+  border-radius: 50%;
+  font-size: 29px;
+}
+h1 {
+  color: #f5e9d8;
+  font-size: clamp(42px, 7.6vw, 82px);
+  font-weight: 400;
+  letter-spacing: .19em;
+  text-shadow: 0 7px 40px #d1a96a2a;
+  animation: title-arrive 1.15s .32s both cubic-bezier(.2,.7,.2,1);
+}
+h1 .amp { color: #dfc28a; font-size: .5em; }
+.date-line { margin-top: 21px; color: #e4c88f; font-size: clamp(24px, 4vw, 37px); letter-spacing: .3em; }
+.date-meta { color: #f0e2d0d0; font-size: 13px; letter-spacing: .28em; }
+.date-lunar { color: #d7c0a6a6; font-size: 11px; letter-spacing: .2em; }
+.ornament { width: min(280px, 70vw); margin: 30px 0 25px; color: #dfc28a; }
+.ornament::before, .ornament::after { background: linear-gradient(90deg, transparent, #dfc28a9e); }
+.ornament span { font-size: 8px; }
+.invite-copy {
+  color: #f1e6d7;
+  font-size: clamp(17px, 2.2vw, 21px);
+  letter-spacing: .2em;
+  line-height: 2.05;
+}
+.invite-copy strong { color: #e4c88f; }
+.hero-actions { gap: 14px; margin-top: 29px; }
+.action {
+  min-height: 46px;
+  padding-inline: 21px;
+  border-color: #dfc28a75;
+  color: #f1e5d5;
+  background: #ffffff08;
+  font-size: 11px;
+  letter-spacing: .14em;
+  transition: color .3s, background .3s, border-color .3s, transform .3s, box-shadow .3s;
+}
+.action:hover { transform: translateY(-3px); border-color: #ead29c; background: #ffffff13; box-shadow: 0 12px 30px #120e1036; }
+.action.primary {
+  border-color: #e3c890;
+  color: #34242a;
+  background: linear-gradient(120deg, #efddae, #c6a66f);
+  box-shadow: 0 5px 25px #c19b5c24;
+}
+.action.primary:hover { background: #f4e5be; box-shadow: 0 10px 32px #c19b5c3c; }
+.sun {
+  right: clamp(65px, 19vw, 280px);
+  bottom: 21%;
+  background: radial-gradient(circle at 35% 35%, #f7e5b9, #d6ad70 72%);
+  box-shadow: 0 0 22px 8px #f7d58b39, 0 0 120px 54px #edae6a20;
+  animation: moon-drift 8s ease-in-out infinite alternate;
+}
+.bird { color: #ead09a99; }
+.landscape { height: 46%; filter: saturate(.8); }
+.scroll-cue { z-index: 1; bottom: 39px; color: #e5cfacb5; font-size: 8px; letter-spacing: .34em; }
+.scroll-cue span { color: #dfc28a; }
+.hero-kicker, .date-line, .date-meta, .date-lunar, .hero .ornament, .invite-copy, .hero-actions {
+  animation: title-arrive .95s both cubic-bezier(.2,.7,.2,1);
+}
+.hero-kicker { animation-delay: .08s; }
+.date-line { animation-delay: .5s; }
+.date-meta { animation-delay: .61s; }
+.date-lunar { animation-delay: .7s; }
+.hero .ornament { animation-delay: .8s; }
+.invite-copy { animation-delay: .9s; }
+.hero-actions { animation-delay: 1s; }
+.section { padding: clamp(84px, 11vw, 132px) 24px; }
+.inner { width: min(1000px, 100%); }
+.section-title {
+  color: var(--ink);
+  font-size: clamp(27px, 4vw, 38px);
+  letter-spacing: .19em;
+}
+.section-subtitle { color: #8d7766; font-size: 9px; letter-spacing: .35em; }
+.countdown-section {
+  overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse at 50% -20%, #8e665034, transparent 60%),
+    linear-gradient(135deg, #33252b, #261c21 60%, #34232b);
+}
+.countdown-section::before {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid #dfc28a24;
+  content: "";
+  pointer-events: none;
+}
+.countdown-section .section-title { color: #f0e4d3; }
+.countdown-section .section-subtitle { color: #dfc28a9c; }
+.countdown-wrap { gap: clamp(15px, 4vw, 48px); }
+.count { min-width: 76px; }
+.count b { color: #e5cb91; font-size: clamp(31px, 5vw, 48px); }
+.count span { color: #eee0cfad; font-size: 9px; letter-spacing: .3em; }
+.count-sep { color: #b9935f; font-size: 20px; }
+.count-caption { color: #ead9c3aa; font-size: 11px; letter-spacing: .2em; }
+.details-section {
+  background:
+    radial-gradient(ellipse at 100% 12%, #ddc9a744, transparent 39%),
+    linear-gradient(160deg, #eee5d6, #f5eee2 45%, #e8dece);
+}
+.details-section .section-title { color: #352a2a; }
+.details-section .section-subtitle { color: #91785c; }
+.info-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(25px, 6vw, 64px);
+  border: 1px solid #a68a6254;
+  color: var(--ink);
+  background: linear-gradient(135deg, #fbf7efed, #f2e9dbf2);
+  box-shadow: 0 28px 80px #4935251c, inset 0 0 0 7px #c8b18a12;
+}
+.info-card::before, .info-card::after {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  border-color: #a7865b88;
+  border-style: solid;
+  content: "";
+  pointer-events: none;
+}
+.info-card::before { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
+.info-card::after { right: 12px; bottom: 12px; border-width: 0 1px 1px 0; }
+.info-row { border-color: #9b7c5733; }
+.info-label { color: #947248; font-size: 11px; letter-spacing: .25em; }
+.info-main { color: #392e2d; font-size: clamp(17px, 2.2vw, 21px); letter-spacing: .06em; }
+.info-sub { color: #76665e; font-size: 12px; }
+.times { border-color: #9b7c5740; }
+.time + .time { border-color: #9b7c5740; }
+.time strong { color: #916d40; font-size: 23px; }
+.time span { color: #76665e; font-size: 11px; }
+.note { color: #806b5c; font-size: 12px; }
+.map-link { color: #8b623b; font-size: 11px; transition: color .2s; }
+.map-link:hover { color: #4b3131; }
+.promise-section {
+  min-height: 610px;
+  background:
+    radial-gradient(ellipse at 50% 50%, #9a6c522a, transparent 42%),
+    linear-gradient(150deg, #39252d, #281d23 58%, #38252d);
+}
+.promise-section::before {
+  width: min(580px, 75vw);
+  border-color: #dfc28a3c;
+  box-shadow: 0 0 0 17px #dfc28a08, 0 0 0 42px #dfc28a06, inset 0 0 90px #d6b47a0a;
+  animation: halo-breathe 8s ease-in-out infinite alternate;
+}
+.promise .small { color: #dfc28a; font-size: 10px; letter-spacing: .45em; }
+.promise h2 { color: #f4e8d9; font-size: clamp(30px, 5vw, 50px); letter-spacing: .22em; }
+.promise p { color: #e6d1b9bd; font-size: 11px; }
+.promise .ornament { margin: 27px auto; }
+.share-section {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 120%, #b2875b20, transparent 58%),
+    #241a1f;
+  text-align: center;
+}
+.share-card {
+  position: relative;
+  width: min(650px, 100%);
+  margin: 0 auto;
+  padding: clamp(35px, 7vw, 68px) clamp(24px, 6vw, 54px);
+  border: 1px solid #dfc28a61;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 50% 0, #fffdf6, transparent 65%),
+    linear-gradient(145deg, #f1e8d9, #e6dac7);
+  box-shadow: 0 25px 90px #120d0f70, inset 0 0 0 8px #a7855310;
+}
+.share-card::before, .share-card::after {
+  position: absolute;
+  inset: 14px;
+  border: 1px solid #a8895a2e;
+  content: "";
+  pointer-events: none;
+}
+.share-card::after { inset: 21px; border-color: #a8895a14; }
+.share-kicker { position: relative; color: #98764e; font: 9px Georgia, serif; letter-spacing: .42em; }
+.share-seal {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  margin: 26px auto 16px;
+  border: 1px solid #aa8758a3;
+  border-radius: 50%;
+  color: #8d3734;
+  font-size: 21px;
+}
+.share-card .section-title { position: relative; font-size: clamp(25px, 4vw, 34px); }
+.share-card .section-subtitle { position: relative; margin-bottom: 23px; color: #8d7766; }
+.share-card .ornament { position: relative; margin: 20px auto; color: #a98758; }
+.share-card .ornament::before, .share-card .ornament::after { background: linear-gradient(90deg, transparent, #a987587a); }
+.share-quote { position: relative; margin: 20px 0 28px; color: #69564c; font-size: 14px; letter-spacing: .2em; line-height: 2; }
+.share-card .action { position: relative; }
+.footer {
+  padding: 38px 20px 44px;
+  color: #dfcdb5a8;
+  background: #1d171a;
+  font-size: 10px;
+  letter-spacing: .2em;
+}
+.footer .seal-mini { border-color: #dfc28a70; color: #dfc28a; }
+.toast { z-index: 40; border-color: #dfc28a78; color: #f7ead8; background: #2b2025f5; }
+.reveal { opacity: 1; transform: none; }
+html.has-js .reveal {
+  opacity: 0;
+  transform: translateY(27px);
+  transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+}
+html.has-js .reveal.visible { opacity: 1; transform: none; }
+@keyframes title-arrive { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes seal-arrive { from { opacity: 0; transform: translateY(16px) rotate(-12deg) scale(.8); } to { opacity: 1; transform: rotate(-5deg) scale(1); } }
+@keyframes glow-drift { from { transform: scale(1) translateX(-.5%); } to { transform: scale(1.05) translateX(.5%); } }
+@keyframes moon-drift { from { transform: translate3d(0,0,0); } to { transform: translate3d(0,-14px,0); } }
+@keyframes halo-breathe { from { opacity: .6; transform: translate(-50%,-50%) scale(.98); } to { opacity: 1; transform: translate(-50%,-50%) scale(1.02); } }
+@media (max-width:760px) {
+  .topbar { height: 60px; padding-inline: 15px; }
+  .topbar.scrolled { height: 56px; }
+  .brand { gap: 7px; font-size: 8px; letter-spacing: .12em; }
+  .brand-stamp { width: 23px; height: 23px; font-size: 13px; }
+  .nav { gap: 9px; }
+  .nav a { display: none; }
+  .share-top { padding: 8px 11px; font-size: 9px; letter-spacing: .07em; }
+  .hero { min-height: max(700px, 100svh); padding: 106px 18px 98px; }
+  .hero::after { right: 16px; left: 16px; }
+  .hero-kicker { font-size: 8px; letter-spacing: .35em; }
+  .seal { width: 61px; height: 61px; margin: 25px 0 18px; }
+  .seal span { width: 46px; height: 46px; font-size: 23px; }
+  h1 { font-size: clamp(34px, 8.6vw, 54px); letter-spacing: .1em; }
+  .date-line { margin-top: 17px; font-size: 27px; letter-spacing: .2em; }
+  .date-meta { font-size: 11px; letter-spacing: .2em; }
+  .date-lunar { font-size: 10px; }
+  .invite-copy { font-size: 16px; letter-spacing: .13em; }
+  .hero-actions { margin-top: 22px; gap: 9px; }
+  .action { min-height: 43px; padding-inline: 14px; font-size: 10px; letter-spacing: .08em; }
+  .landscape { height: 34%; }
+  .sun { right: 17%; bottom: 18%; width: 64px; }
+  .bird.b1 { left: 10%; bottom: 26%; }
+  .bird.b2 { left: 16%; bottom: 27%; }
+  .scroll-cue { bottom: 34px; font-size: 7px; }
+  .section { padding: 76px 18px; }
+  .countdown-section { padding: 72px 13px; }
+  .countdown-section::before { inset: 10px; }
+  .countdown-wrap { gap: 7px; }
+  .count { min-width: 51px; }
+  .count b { font-size: clamp(25px, 7.4vw, 34px); }
+  .count span { font-size: 8px; }
+  .count-sep { font-size: 17px; }
+  .count-caption { font-size: 9px; letter-spacing: .1em; }
+  .details-section .section-subtitle { margin-bottom: 27px; }
+  .info-card { padding: 28px 21px; }
+  .info-row { grid-template-columns: 54px 1fr; gap: 10px; padding: 19px 0; }
+  .info-label { font-size: 10px; }
+  .info-main { font-size: 16px; line-height: 1.65; }
+  .info-sub { font-size: 11px; line-height: 1.8; }
+  .time { padding: 17px 3px; }
+  .time strong { font-size: 17px; }
+  .time span { font-size: 9px; letter-spacing: .08em; }
+  .note { font-size: 10px; line-height: 1.8; }
+  .promise-section { min-height: 490px; }
+  .promise-section::before { width: 78vw; }
+  .promise h2 { font-size: clamp(28px, 7vw, 39px); letter-spacing: .13em; }
+  .share-card { padding: 42px 25px; }
+  .share-card::before { inset: 10px; }
+  .share-card::after { inset: 16px; }
+}
+@media (max-width:380px) {
+  .hero { min-height: max(670px, 100svh); }
+  .date-line { font-size: 24px; }
+  .invite-copy { font-size: 14px; }
+  .count { min-width: 45px; }
+  .count b { font-size: 25px; }
+  .count-sep { font-size: 15px; }
+  .info-card { padding-inline: 17px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-kicker, .seal, h1, .date-line, .date-meta, .date-lunar, .hero .ornament, .invite-copy, .hero-actions {
+    animation: none !important;
+  }
+  html.has-js .reveal { opacity: 1; transform: none; }
+  .atmosphere { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="page-grain" aria-hidden="true"></div>
+<canvas class="atmosphere" id="atmosphere" aria-hidden="true"></canvas>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#home"><span class="brand-stamp">囍</span><span>WEDDING INVITATION</span></a>
+  <nav class="nav" aria-label="请帖导航">
+    <a href="#details">婚礼信息</a><a href="#countdown">良辰倒计时</a><a href="#promise">新人寄语</a>
+    <button class="share-top share-invitation" type="button">分享请柬　↗</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-kicker">W E D D I N G　 I N V I T A T I O N</div>
+    <div class="seal" aria-label="囍字喜印"><span>囍</span></div>
+    <h1>洪江流 <span class="amp">&</span> 江宜静</h1>
+    <div class="date-line">2027 . 01 . 02</div>
+    <div class="date-meta">星期六　·　江西 吉安</div>
+    <div class="date-lunar">农历丙午年冬月廿五</div>
+    <div class="ornament"><span>◆</span></div>
+    <div class="invite-copy">谨订于 <strong>二〇二七年一月二日</strong><br>敬备喜筵　恭候光临</div>
+    <div class="hero-actions">
+      <a class="action primary" href="#details">查看婚礼详情　↓</a>
+      <button class="action" id="calendarButton" type="button">加入日历　＋</button>
+    </div>
+    <span class="bird b1" aria-hidden="true">⌁⌁</span><span class="bird b2" aria-hidden="true">⌁⌁</span>
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="landscape" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="吉安青原山层峦剪影">
+      <g class="mountain-layer far"><path fill="#77515a" d="M0 235 135 210 244 230 345 194 451 218 563 183 672 214 780 186 894 222 1005 187 1110 224 1216 196 1328 222 1440 193V460H0Z"/><path fill="#63414a" d="m0 276 117-30 93 21 117-43 113 38 116-62 116 49 114-36 110 40 95-51 123 52 98-31 108 31 120-41v247H0z"/></g>
+      <g class="mountain-layer mid"><path fill="#49313a" d="m0 346 130-19 108-49 105 27 121-83 99 53 109-104 93 83 92-94 95 92 96-45 102 66 101-26 99 50 89-29v188H0Z"/></g>
+      <g class="mountain-layer near" fill="#30232b"><path d="m0 387 110-31 116-37 111-5 114-54 101 40 106-65 76 41 93-72 94 79 81-34 96 42 100-31 142 44v156H0Z"/><g fill="#241b21">
+        <path d="m151 329 13-46 13 46zm-5-21h36v5h-36zm-6 15h48v5h-48z"/><path d="m572 293 12-43 12 43zm-5-20h34v5h-34zm-6 14h46v5h-46z"/><path d="m1153 340 13-49 13 49zm-6-22h38v5h-38zm-6 16h50v5h-50z"/><path d="m1328 346 12-46 12 46zm-5-21h34v5h-34zm-6 15h46v5h-46z"/>
+      </g></g>
+    </svg>
+    <div class="scroll-cue">SCROLL TO DISCOVER<span>⌄</span></div>
+  </section>
+
+  <section class="countdown-section" id="countdown">
+    <div class="inner">
+      <div class="section-title countdown-title">赴一场冬日之约</div>
+      <div class="section-subtitle">COUNTING DOWN TO OUR DAY</div>
+      <div class="countdown-wrap" id="countdownTimer" aria-label="距离婚礼还有">
+        <div class="count"><b id="days">--</b><span>天</span></div><div class="count-sep">:</div>
+        <div class="count"><b id="hours">--</b><span>时</span></div><div class="count-sep">:</div>
+        <div class="count"><b id="minutes">--</b><span>分</span></div><div class="count-sep">:</div>
+        <div class="count"><b id="seconds">--</b><span>秒</span></div>
+      </div>
+      <p class="count-caption" id="countdownCaption">吉安青原山　·　2027年1月2日 12:18</p>
+    </div>
+  </section>
+
+  <section class="section details-section" id="details">
+    <div class="inner">
+      <h2 class="section-title">婚礼信息</h2>
+      <p class="section-subtitle">THE WEDDING DETAILS</p>
+      <div class="info-card reveal">
+        <div class="info-row">
+          <div class="info-label">日　期</div>
+          <div><div class="info-main">2027 年 1 月 2 日　星期六</div><div class="info-sub">农历丙午年冬月廿五</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">地　点</div>
+          <div><div class="info-main">秘境温泉度假酒店</div><div class="info-sub">青原山风景名胜区<br>江西省吉安市青原区青原山风景名胜区</div><a class="map-link" href="https://uri.amap.com/search?keyword=%E7%A7%98%E5%A2%83%E6%B8%A9%E6%B3%89%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97&city=%E5%90%89%E5%AE%89" target="_blank" rel="noopener noreferrer">在地图中查看　↗</a></div>
+        </div>
+        <div class="times" aria-label="婚礼当天流程">
+          <div class="time"><strong>11:30</strong><span>迎宾</span></div>
+          <div class="time"><strong>12:18</strong><span>仪式</span></div>
+          <div class="time"><strong>12:58</strong><span>午宴</span></div>
+        </div>
+        <p class="note">山间冬寒，酒店备有温泉，可自备泳衣。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise-section section" id="promise">
+    <div class="promise reveal">
+      <div class="small">FROM THIS DAY FORWARD</div>
+      <h2>此后山高水长<br>皆有人同行</h2>
+      <div class="ornament"><span>◆</span></div>
+      <p>洪江流　·　江宜静　敬邀</p>
+      <p>2027.01.02　·　吉安</p>
+    </div>
+  </section>
+
+  <section class="share-section section" id="share">
+    <div class="share-card reveal">
+      <div class="share-kicker">A NOTE FOR YOU</div>
+      <div class="share-seal" aria-hidden="true">囍</div>
+      <h2 class="section-title">期待与您　共赴良辰</h2>
+      <p class="section-subtitle">A DAY TO REMEMBER　·　谨此奉邀</p>
+      <div class="ornament"><span>◆</span></div>
+      <p class="share-quote">谨订于　二〇二七年一月二日<br>敬备喜筵　恭候光临</p>
+      <button class="action primary share-invitation" type="button">分享这份邀请　↗</button>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="seal-mini">囍</div>洪江流 & 江宜静　·　2027年1月2日　·　吉安<br><br>THANK YOU FOR BEING PART OF OUR STORY</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  document.documentElement.classList.add("has-js");
+  const toast = document.querySelector("#toast");
+  let toastTimer;
+  function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add("show");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove("show"), 3600);
+  }
+
+  const weddingDate = new Date("2027-01-02T12:18:00+08:00").getTime();
+  let countdownInterval;
+  function updateCountdown() {
+    const remaining = weddingDate - Date.now();
+    if (remaining <= 0) {
+      window.clearInterval(countdownInterval);
+      document.querySelector("#countdownTimer").innerHTML = '<div class="section-title">良辰已至　敬候光临</div>';
+      document.querySelector("#countdownCaption").textContent = "洪江流 & 江宜静　·　吉安青原山";
+      return;
+    }
+    const values = {
+      days: Math.floor(remaining / 86400000),
+      hours: Math.floor(remaining / 3600000) % 24,
+      minutes: Math.floor(remaining / 60000) % 60,
+      seconds: Math.floor(remaining / 1000) % 60
+    };
+    Object.entries(values).forEach(([id, value]) => { document.querySelector(`#${id}`).textContent = String(value).padStart(2, "0"); });
+  }
+  updateCountdown();
+  if (weddingDate > Date.now()) countdownInterval = window.setInterval(updateCountdown, 1000);
+
+  const topbar = document.querySelector("#topbar");
+  window.addEventListener("scroll", () => topbar.classList.toggle("scrolled", window.scrollY > 24), { passive: true });
+  topbar.classList.toggle("scrolled", window.scrollY > 24);
+
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .12 });
+    reveals.forEach(node => observer.observe(node));
+  } else {
+    reveals.forEach(node => node.classList.add("visible"));
+  }
+
+  if (window.matchMedia("(hover:hover) and (pointer:fine)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) {
+    window.addEventListener("pointermove", event => {
+      const progress = Math.max(0, Math.min(1, event.clientY / window.innerHeight));
+      document.querySelectorAll(".mountain-layer").forEach((layer, index) => {
+        const depth = (index + 1) * 8;
+        layer.style.transform = `translateY(${(progress - .5) * depth}px)`;
+      });
+    }, { passive: true });
+  }
+
+  const atmosphere = document.querySelector("#atmosphere");
+  const context = atmosphere.getContext("2d");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if (context && !reducedMotion) {
+    let width = 0;
+    let height = 0;
+    let particles = [];
+    let frame = 0;
+    let animationFrame = 0;
+    const resize = () => {
+      const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      atmosphere.width = Math.round(width * ratio);
+      atmosphere.height = Math.round(height * ratio);
+      context.setTransform(ratio, 0, 0, ratio, 0, 0);
+      const count = width < 700 ? 18 : 34;
+      particles = Array.from({ length: count }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        radius: Math.random() * 1.5 + .45,
+        speed: Math.random() * .18 + .04,
+        drift: (Math.random() - .5) * .15,
+        phase: Math.random() * Math.PI * 2
+      }));
+    };
+    const draw = () => {
+      context.clearRect(0, 0, width, height);
+      particles.forEach(particle => {
+        particle.y -= particle.speed;
+        particle.x += particle.drift;
+        if (particle.y < -4) { particle.y = height + 4; particle.x = Math.random() * width; }
+        if (particle.x < -4) particle.x = width + 4;
+        if (particle.x > width + 4) particle.x = -4;
+        const shimmer = .28 + (Math.sin(frame * .012 + particle.phase) + 1) * .22;
+        context.beginPath();
+        context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+        context.fillStyle = `rgba(235, 211, 165, ${shimmer})`;
+        context.fill();
+      });
+      frame += 1;
+      animationFrame = window.requestAnimationFrame(draw);
+    };
+    const pause = () => {
+      window.cancelAnimationFrame(animationFrame);
+      animationFrame = 0;
+    };
+    const resume = () => {
+      if (!document.hidden && !animationFrame) animationFrame = window.requestAnimationFrame(draw);
+    };
+    resize();
+    resume();
+    window.addEventListener("resize", resize, { passive: true });
+    document.addEventListener("visibilitychange", () => document.hidden ? pause() : resume());
+  }
+
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+    const temporary = document.createElement("textarea");
+    temporary.value = text;
+    temporary.setAttribute("readonly", "");
+    temporary.style.position = "fixed";
+    temporary.style.opacity = "0";
+    document.body.appendChild(temporary);
+    temporary.select();
+    const copied = document.execCommand("copy");
+    temporary.remove();
+    return copied;
+  }
+
+  async function shareInvitation() {
+    if (location.protocol === "file:") {
+      showToast("这是本地预览，file:// 地址无法发给宾客。免费发布后就能分享网页链接。");
+      return;
+    }
+    const shareData = { title: "洪江流 & 江宜静｜婚礼邀请", text: "此后山高水长，皆有人同行。2027年1月2日，期待与您共赴良辰。", url: location.href };
+    try {
+      if (navigator.share) await navigator.share(shareData);
+      else if (await copyText(location.href)) showToast("请柬链接已复制，打开微信粘贴分享即可。");
+      else showToast("复制失败，请手动复制浏览器地址栏链接。");
+    } catch (error) {
+      if (error.name !== "AbortError") showToast("分享未能启动，请复制浏览器地址栏链接。");
+    }
+  }
+  document.querySelectorAll(".share-invitation").forEach(button => button.addEventListener("click", shareInvitation));
+
+  document.querySelector("#calendarButton").addEventListener("click", () => {
+    const calendar = [
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Wedding Invitation//ZH",
+      "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
+      "UID:wedding-20270102-hong-jiangliu-jiang-yijing@invitation",
+      `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "")}`, "DTSTART:20270102T041800Z", "DTEND:20270102T080000Z",
+      "SUMMARY:洪江流 & 江宜静 婚礼",
+      "LOCATION:秘境温泉度假酒店\\, 江西省吉安市青原区青原山风景名胜区",
+      "DESCRIPTION:11:30迎宾，12:18仪式，12:58午宴。农历丙午年冬月廿五。",
+      "END:VEVENT", "END:VCALENDAR"
+    ].join("\r\n");
+    const blob = new Blob(["\uFEFF", calendar], { type: "text/calendar;charset=utf-8" });
+    const link = document.createElement("a");
+    const objectUrl = URL.createObjectURL(blob);
+    link.href = objectUrl;
+    link.download = "洪江流与江宜静-婚礼日历.ics";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+    showToast("日历邀请已生成。请打开下载的 .ics 文件添加到日历。");
+  });
+
+})();
+</script>
+</body>
+</html>
